@@ -2,7 +2,7 @@
 
 I’m a true Data Enthusiast, and nothing excites me more than finding order in chaos! 📊✨
 
-Currently, I'm a Postdoctoral Researcher at <a href="https://www.softlab.unimore.it/">Softlab</a>, diving deep into Data Analytics.
+Currently, I'm a Researcher & Data Scientist at <a href="https://www.unisr.it/">UniSR</a>, diving deep into Data Analytics.
 
 Some highlights of me: 
 
