@@ -7,7 +7,7 @@ Currently, I'm a Researcher & Data Scientist at <a href="https://www.unisr.it/">
 Some highlights of me: 
 
 - 📝 I've a bunch of <a href="https://scholar.google.com/citations?user=jCZGBSgAAAAJ&hl=it">papers</a> accepted at top conferences.
-- 🤳 I'm the social media manager and content creator of <a href="https://www.instagram.com/milanoazzurra1984/">Milano Azzurra 1984</a>, a page with more than 1k followers. 
+- 🤳 I'm the social media manager and content creator of <a href="https://www.instagram.com/milanoazzurra1984/">Milano Azzurra 1984</a>, a page with more than 2k followers. 
 - 🤖 I'm a huge fan of GenAI and prompting for producing art.
   - 🎵 <a href="https://soundraw.io/">Soundraw</a> for generating new beats
   - 🖌️ <a href="https://leonardo.ai/">LeonardoAI</a> for generating new images
