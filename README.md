@@ -18,17 +18,6 @@ Some highlights of me:
   - 🔍 Explainable AI
   - 📄 OCR and vision-language models for clinical documents
 
-### 🚧 What I'm working on
-
-| Project | Progress | Stage |
-| --- | --- | --- |
-| Lung disease progression in systemic sclerosis | 🟩🟩🟩🟩⬜ | Writing |
-| Long-term risk in systemic sclerosis | 🟩🟩🟩⬜⬜ | Experiments |
-| Genomics and survival in biliary tract cancer | 🟩🟩🟩⬜⬜ | Experiments |
-| Reading clinical documents with AI | 🟩🟩⬜⬜⬜ | Study design |
-
-<sub>Idea → Study design → Experiments → Writing → Published</sub>
-
 ### :hammer_and_wrench: Languages and Tools :
 
 <div>
