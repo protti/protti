@@ -12,10 +12,22 @@ Some highlights of me:
   - 🎵 <a href="https://soundraw.io/">Soundraw</a> for generating new beats
   - 🖌️ <a href="https://leonardo.ai/">LeonardoAI</a> for generating new images
 - 🌱 I’m currently learning Spanish to add another language to my repertoire after Italian, Neapolitan, English, and French.
-- 👯 I’m looking to collaborate on these new interesting technologies:
-  - 🪙 <a href="https://huggingface.co/papers/2404.19737">Multi-Token Prediction</a>
-  - 🐍 <a href="https://github.com/state-spaces/mamba">Mamba</a>
-  - 🕸 <a href="https://github.com/KindXiaoming/pykan">Kolmogorov Arnold Networks </a>
+- 👯 I’m interested in, and happy to collaborate on:
+  - 🏥 AI for healthcare on real-world clinical data
+  - ⏳ Survival analysis and patient histories over time
+  - 🔍 Explainable AI
+  - 📄 OCR and vision-language models for clinical documents
+
+### 🚧 What I'm working on
+
+| Project | Progress | Stage |
+| --- | --- | --- |
+| Lung disease progression in systemic sclerosis | 🟩🟩🟩🟩⬜ | Writing |
+| Long-term risk in systemic sclerosis | 🟩🟩🟩⬜⬜ | Experiments |
+| Genomics and survival in biliary tract cancer | 🟩🟩🟩⬜⬜ | Experiments |
+| Reading clinical documents with AI | 🟩🟩⬜⬜⬜ | Study design |
+
+<sub>Idea → Study design → Experiments → Writing → Published</sub>
 
 ### :hammer_and_wrench: Languages and Tools :
 
