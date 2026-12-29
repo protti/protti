@@ -4,6 +4,8 @@ I’m a true Data Enthusiast, and nothing excites me more than finding order in 
 
 Currently, I'm a Researcher & Data Scientist at <a href="https://www.unisr.it/">UniSR</a>, diving deep into Data Analytics.
 
+🌐 Take a look at my <a href="https://donato-tiano-portfolio.vercel.app">portfolio</a> for my publications, projects and resume.
+
 Some highlights of me: 
 
 - 📝 I've a bunch of <a href="https://scholar.google.com/citations?user=jCZGBSgAAAAJ&hl=it">papers</a> accepted at top conferences.
